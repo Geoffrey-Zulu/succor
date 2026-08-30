@@ -1,0 +1,52 @@
+/*
+ * Succor's palette, ported from the reference's _ds/styles.css "Industry"
+ * base with the page-level Succor retune folded in as the default — not
+ * layered on top as an override. Ramps are OKLCH-derived in the source
+ * design system; values are copied verbatim.
+ */
+:root {
+  --color-bg: #e2dfd2;
+  --color-surface: #d8d4c3;
+  --color-text: #120f07;
+  --color-divider: color-mix(in srgb, #120f07 16%, transparent);
+
+  --color-neutral-100: #f5f4ec;
+  --color-neutral-200: #e8e6df;
+  --color-neutral-300: #d4d3cb;
+  --color-neutral-400: #b7b6af;
+  --color-neutral-500: #989790;
+  --color-neutral-600: #7c7a74;
+  --color-neutral-700: #5f5e57;
+  --color-neutral-800: #42413b;
+  --color-neutral-900: #2b2a25;
+
+  /* accent = deep teal, accent-2 = growth green — Succor's two brand hues */
+  --color-accent: #0f5566;
+  --color-accent-100: #e3f0f3;
+  --color-accent-200: #c1dfe6;
+  --color-accent-300: #93c4ce;
+  --color-accent-400: #4e93a5;
+  --color-accent-500: #0f5566;
+  --color-accent-600: #0b4453;
+  --color-accent-700: #093240;
+  --color-accent-800: #05222c;
+  --color-accent-900: #02141a;
+
+  --color-accent-2: #5e9a72;
+  --color-accent-2-100: #e7f2eb;
+  --color-accent-2-200: #c8e2d3;
+  --color-accent-2-300: #9ec9b1;
+  --color-accent-2-400: #7bb28f;
+  --color-accent-2-500: #5e9a72;
+  --color-accent-2-600: #477d5b;
+  --color-accent-2-700: #325f44;
+  --color-accent-2-800: #1f402d;
+  --color-accent-2-900: #102619;
+
+  /* the mark's node — never used for text, only the logo and small highlights */
+  --color-node-orange: #e08a3c;
+
+  --shadow-sm: 0 1px 2px color-mix(in srgb, #2b2a25 14%, transparent);
+  --shadow-md: 0 3px 10px color-mix(in srgb, #2b2a25 16%, transparent);
+  --shadow-lg: 0 12px 32px color-mix(in srgb, #2b2a25 22%, transparent);
+}

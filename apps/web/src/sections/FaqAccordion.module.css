@@ -1,0 +1,30 @@
+.section {
+  padding: calc(2 * var(--leading)) 0 calc(2 * var(--leading));
+}
+.list {
+  max-width: 76ch;
+  border-top: 1px solid var(--color-divider);
+}
+.item {
+  border-bottom: 1px solid var(--color-divider);
+}
+.summary {
+  cursor: pointer;
+  padding: var(--leading) 0;
+  font-family: var(--font-heading);
+  font-weight: var(--font-heading-weight);
+  font-size: 20px;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  list-style: none;
+}
+.summary::-webkit-details-marker {
+  display: none;
+}
+.answer {
+  font-size: 15px;
+  line-height: var(--leading);
+  margin: 0 0 var(--leading);
+  max-width: 64ch;
+  color: color-mix(in srgb, var(--color-text) 78%, transparent);
+}

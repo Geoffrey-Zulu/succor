@@ -1,0 +1,20 @@
+.row {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-heading);
+  font-weight: var(--font-heading-weight);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-accent-700);
+  margin: 0 0 var(--half);
+}
+.rule {
+  height: 1px;
+  background: var(--color-divider);
+  margin: 0 0 var(--leading);
+}
+.ruleWide {
+  margin: 0 0 calc(var(--leading) + 8px);
+}

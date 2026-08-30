@@ -1,0 +1,4 @@
+{
+  "extends": "@succor/config/typescript/react-app.json",
+  "include": ["src"]
+}

@@ -1,0 +1,22 @@
+.strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  border-top: 1px solid var(--color-divider);
+  border-bottom: 1px solid var(--color-divider);
+}
+.cell {
+  padding: var(--leading);
+  border-left: 1px solid var(--color-divider);
+}
+.cell:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.value {
+  font-size: 26px;
+  letter-spacing: 0.02em;
+}
+.label {
+  font-size: 13px;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}

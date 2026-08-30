@@ -1,0 +1,4 @@
+{
+  "extends": "@succor/config/typescript/base.json",
+  "include": ["src"]
+}

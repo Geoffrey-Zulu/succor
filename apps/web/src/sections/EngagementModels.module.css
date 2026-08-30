@@ -1,0 +1,18 @@
+.section {
+  padding: calc(2 * var(--leading)) 0 calc(2 * var(--leading));
+}
+.modelCell {
+  font-family: var(--font-heading);
+  font-weight: var(--font-heading-weight);
+  font-size: 19px;
+  letter-spacing: 0.02em;
+}
+.getCell {
+  color: color-mix(in srgb, var(--color-text) 78%, transparent);
+}
+.note {
+  font-size: 13px;
+  line-height: var(--leading);
+  margin: var(--leading) 0 0;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}

@@ -1,0 +1,18 @@
+node_modules/
+dist/
+dist-ssr/
+.turbo/
+coverage/
+*.local
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+test-results/
+playwright-report/
+.firebase/
+firebase-debug.log
+
+# Design reference (not part of the deployable app — never commit/push this)
+/Succor Innovations logo design system/

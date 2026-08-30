@@ -1,0 +1,36 @@
+.section {
+  padding: calc(2.5 * var(--leading)) 0 calc(2 * var(--leading));
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0;
+  border-top: 1px solid var(--color-divider);
+}
+.step {
+  padding: var(--leading);
+  border-left: 1px solid var(--color-divider);
+}
+.step:first-child {
+  border-left: 0;
+  padding-left: 0;
+}
+.stepIndex {
+  font-size: 44px;
+  line-height: 1;
+  letter-spacing: 0.02em;
+  color: var(--color-accent-300);
+}
+.stepTitle {
+  font-size: 19px;
+  line-height: var(--leading);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin: var(--half) 0 0;
+}
+.stepDesc {
+  font-size: 14px;
+  line-height: var(--leading);
+  margin: 6px 0 0;
+  color: color-mix(in srgb, var(--color-text) 78%, transparent);
+}

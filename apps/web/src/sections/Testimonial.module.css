@@ -1,0 +1,17 @@
+.section {
+  padding: calc(2 * var(--leading)) 0 calc(2.5 * var(--leading));
+}
+.quote {
+  font-size: clamp(24px, 2.8vw, 36px);
+  line-height: 1.25;
+  letter-spacing: 0;
+  max-width: 38ch;
+  margin: 0;
+  text-wrap: balance;
+}
+.caption {
+  font-size: 15px;
+  line-height: var(--leading);
+  margin: calc(1.5 * var(--leading)) 0 0;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}

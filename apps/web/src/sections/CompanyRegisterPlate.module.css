@@ -1,0 +1,54 @@
+.section {
+  padding: calc(2.5 * var(--leading)) 0 calc(2 * var(--leading));
+}
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  border-bottom: 1px solid var(--color-divider);
+  font-family: var(--font-heading);
+  font-weight: var(--font-heading-weight);
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.header span {
+  padding: var(--half) var(--leading);
+  line-height: var(--leading);
+}
+.header span:first-child {
+  flex: 1;
+  min-width: 16ch;
+}
+.header span:not(:first-child) {
+  border-left: 1px solid var(--color-divider);
+  white-space: nowrap;
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}
+.num {
+  font-family: var(--font-heading);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--color-accent-700);
+}
+.recordCell {
+  font-size: 15px;
+}
+.valueCell {
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  white-space: nowrap;
+}
+.remarkCell {
+  font-size: 15px;
+  color: color-mix(in srgb, var(--color-text) 78%, transparent);
+}
+.footnote {
+  margin: 0;
+  padding: var(--half) var(--leading);
+  border-top: 1px solid var(--color-divider);
+  font-size: 13px;
+  line-height: var(--leading);
+  color: color-mix(in srgb, var(--color-text) 70%, transparent);
+}

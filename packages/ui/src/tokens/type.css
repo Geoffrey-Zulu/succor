@@ -1,0 +1,23 @@
+/*
+ * Barlow Condensed (headings) over Barlow (body) — the reference site's
+ * actual typefaces. Self-hosted from apps/web/public/fonts; see
+ * apps/web/src/styles/fonts.css for the @font-face declarations.
+ */
+:root {
+  --font-heading: "Barlow Condensed", system-ui, sans-serif;
+  --font-heading-weight: 600;
+  --font-body: "Barlow", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: var(--font-heading-weight);
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
